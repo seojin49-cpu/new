@@ -1,0 +1,16 @@
+---
+alwaysApply: true
+---
+---
+description: UI/UX 디자인 시스템 및 Tailwind CSS 스타일 규칙
+globs: app/**/*.{tsx,ts}, components/**/*.{tsx,ts}
+---
+
+# UI & Styling Rules
+- **Theme Color:** 보라색 포인트 컬러(`#C084FC`)를 `primary`로 사용한다.
+- **Design System:** - 모서리는 `rounded-2xl`을 기본으로 한다.
+  - 부드러운 그림자(`shadow-md`)를 활용하여 카드 UI를 구성한다.
+  - 파스텔톤의 밝고 깔끔한 배경색을 유지한다.
+- **Components:** - Lucide React 아이콘을 사용한다.
+  - `components/ui`의 원자 컴포넌트를 우선 활용한다.
+- **Responsiveness:** 모바일 우선(Mobile-First) 반응형 레이아웃을 준수한다.
